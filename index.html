@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AxiomAI — Yapay Zeka & Otomasyon Danışmanlığı</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top" class="logo">NetAI</a>
+    <nav aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#roi">ROI Hesaplayıcı</a>
+      <a href="#iletisim">Görüşme</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">● Yapay Zeka &amp; Süreç Otomasyonu</span>
+    <h1>
+      Manuel süreçleri
+      <span class="gradient-text">otonom iş akışlarına</span>
+      dönüştürün.
+    </h1>
+    <p>
+      Operasyonel darboğazları yapay zeka ajanları, akıllı entegrasyonlar ve
+      ölçülebilir otomasyon mimarileriyle ortadan kaldırıyoruz.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#roi" class="btn-primary">Tasarruf Hesapla</a>
+      <a href="#hizmetler" class="btn-secondary">Hizmetleri İncele</a>
+    </div>
+
+    <div class="hero-stats">
+      <div>
+        <strong>%40+</strong>
+        <span>Zaman tasarrufu</span>
+      </div>
+      <div>
+        <strong>7/24</strong>
+        <span>Kesintisiz akış</span>
+      </div>
+      <div>
+        <strong>4–8 Hafta</strong>
+        <span>Kurulum süresi</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    <div class="workflow-card">
+      <div class="workflow-header">
+        <span class="dot"></span>
+        <span>Canlı Otomasyon Akışı</span>
+        <span class="status-pill">Aktif</span>
+      </div>
+
+      <div class="workflow-step">
+        <div class="step-icon">01</div>
+        <div>
+          <strong>Veri &amp; Talep Toplama</strong>
+          <small>E-posta, CRM ve PDF kaynakları okunuyor</small>
+        </div>
+      </div>
+
+      <div class="workflow-connector"></div>
+
+      <div class="workflow-step">
+        <div class="step-icon accent">02</div>
+        <div>
+          <strong>AI Ajan Sınıflandırma</strong>
+          <small>Önceliklendirme ve özetleme tamamlandı</small>
+        </div>
+      </div>
+
+      <div class="workflow-connector"></div>
+
+      <div class="workflow-step">
+        <div class="step-icon success">03</div>
+        <div>
+          <strong>Otonom Aksiyon</strong>
+          <small>ERP/CRM güncellendi · +4.2 saat/gün</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="usage-note">
+      <strong>Nasıl kullanılır?</strong> Önce hizmetleri inceleyin, ROI hesaplayıcıyla tahmini kazancı görün, ardından kısa formla görüşme bırakın.
+    </p>
+    <section id="hizmetler">
+      <h2>Hizmetler</h2>
+
+      <article class="card">
+        <h3>RAG &amp; Bilgi Asistanları</h3>
+        <p>Şirket içi dokümanlar, PDF’ler ve destek kayıtları üzerinde çalışan güvenli yapay zeka asistanları.</p>
+      </article>
+
+      <article class="card">
+        <h3>CRM &amp; Operasyon Otomasyonu</h3>
+        <p>Tekrarlayan veri girişi, fatura eşleştirme ve müşteri yönlendirme adımlarını otomatikleştirme.</p>
+      </article>
+
+      <article class="card">
+        <h3>Özel İş Akışı Denetimi</h3>
+        <p>Mevcut süreçlerdeki darboğazları ölçüp en yüksek ROI getiren otomasyon yol haritasını çıkarma.</p>
+      </article>
+    </section>
+
+   <section id="roi">
+  <h2>ROI Hesaplayıcı</h2>
+  <p class="section-lead">Ekibinizin otomasyonla kazanabileceği tahmini zaman ve maliyeti görün.</p>
+
+  <div class="roi-grid">
+    <div class="roi-controls">
+      <label class="control">
+        <span>Ekip Büyüklüğü: <strong id="teamValue">10</strong> kişi</span>
+        <input id="teamRange" type="range" min="1" max="100" value="10" />
+      </label>
+
+      <label class="control">
+        <span>Haftalık Manuel İş (kişi başı): <strong id="hoursValue">6</strong> saat</span>
+        <input id="hoursRange" type="range" min="1" max="25" value="6" />
+      </label>
+    </div>
+
+    <div class="roi-output" aria-live="polite">
+      <div class="metric">
+        <span>Haftalık Kazanılan Süre</span>
+        <strong id="weeklyHours">24 saat</strong>
+      </div>
+      <div class="metric">
+        <span>Aylık Tahmini Tasarruf</span>
+        <strong id="monthlySaving">₺0</strong>
+      </div>
+      <div class="metric highlight">
+        <span>Yıllık Tahmini Tasarruf</span>
+        <strong id="yearlySaving">₺0</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="iletisim">
+  <h2>Keşif Görüşmesi</h2>
+  <p class="section-lead">Ekibinizin süreçlerini birlikte değerlendirelim. Size 24 saat içinde dönüş yapalım.</p>
+
+  <form id="contactForm" class="contact-form">
+    <div class="form-row">
+      <label class="field">
+        <span>Ad Soyad</span>
+        <input type="text" id="fullName" required placeholder="Örn: Deniz Kaya" />
+      </label>
+
+      <label class="field">
+        <span>İş E-postası</span>
+        <input type="email" id="email" required placeholder="deniz@sirket.com" />
+      </label>
+    </div>
+
+    <label class="field">
+      <span>Hangi süreci otomatikleştirmek istiyorsunuz?</span>
+      <textarea id="message" rows="4" required placeholder="Örn: Müşteri destek taleplerinin sınıflandırılması ve CRM aktarımı..."></textarea>
+    </label>
+
+    <button type="submit" class="btn-primary">Görüşme Talep Et</button>
+    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 NetAI — Portfolyo Projesi</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
